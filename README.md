@@ -1,4 +1,4 @@
-# Cu-Ni Binary Phase Diagram Analysis Project
+# Cu-Ni Binary Phase Diagram Analysis Project update
 
 A comprehensive computational materials science project for analyzing the Copper-Nickel (Cu-Ni) binary phase diagram using CALPHAD (CALculation of PHAse Diagrams) methodology. This project demonstrates complete solid solubility behavior, phase transformation kinetics, and practical alloy design applications.
 
@@ -49,12 +49,14 @@ The analysis focuses on the Cu-40Ni composition, which represents a typical comm
 ### Method 1: Using Conda Environment (Recommended)
 
 1. **Clone the repository**:
+
    ```bash
    git clone <https://github.com/Yohannes-damena/CuNI_PhaseDiagrams>
    cd "Engineering Material Assignment"
    ```
 
 2. **Create and activate the conda environment**:
+
    ```bash
    cd CuNi_PhaseDiagram
    conda env create -f environment.yml
@@ -69,12 +71,14 @@ The analysis focuses on the Cu-40Ni composition, which represents a typical comm
 ### Method 2: Manual Installation
 
 1. **Create a new conda environment**:
+
    ```bash
    conda create -n cu_ni_env python=3.11
    conda activate cu_ni_env
    ```
 
 2. **Install required packages**:
+
    ```bash
    conda install -c conda-forge pycalphad matplotlib numpy scipy jupyter
    ```
@@ -107,6 +111,7 @@ Engineering Material Assignment/
 ### Running the Main Analysis
 
 1. **Activate the environment**:
+
    ```bash
    conda activate cu_ni_env
    ```
@@ -117,6 +122,7 @@ Engineering Material Assignment/
    ```
 
 This will generate:
+
 - Binary phase diagram plot
 - Phase fraction analysis for Cu-40Ni alloy
 - Detailed temperature calculations
@@ -129,6 +135,7 @@ python plot_CuNi.py
 ```
 
 This script provides additional analysis including:
+
 - Energy surface calculations
 - Gibbs energy analysis
 - Equilibrium composition calculations
@@ -136,6 +143,7 @@ This script provides additional analysis including:
 ## 📊 Diagrams Generated
 
 ### 1. Binary Phase Diagram
+
 - **X-axis**: Mole fraction of Ni (0 to 1)
 - **Y-axis**: Temperature (400K to 1800K)
 - **Features**:
@@ -145,6 +153,7 @@ This script provides additional analysis including:
   - Professional scientific formatting
 
 ### 2. Phase Fraction Analysis
+
 - **Composition**: Cu-40Ni (X(Ni) = 0.40)
 - **Temperature Range**: 400K to 1800K
 - **Features**:
@@ -154,6 +163,7 @@ This script provides additional analysis including:
   - Two-phase region visualization
 
 ### 3. Energy Surface Analysis (plot_CuNi.py)
+
 - **Gibbs Energy Surfaces**: All phases at 1550K
 - **Equilibrium Compositions**: Calculated using Newton's method
 - **Phase Stability**: Visual comparison of phase energies
@@ -161,11 +171,13 @@ This script provides additional analysis including:
 ## 📦 Packages Used
 
 ### Core Scientific Computing
+
 - **Python 3.11**: Programming language
 - **NumPy**: Numerical computations and array operations
 - **SciPy**: Scientific computing and optimization algorithms
 
 ### CALPHAD and Thermodynamics
+
 - **pycalphad**: CALPHAD methodology implementation
   - Database management
   - Equilibrium calculations
@@ -173,12 +185,14 @@ This script provides additional analysis including:
   - Thermodynamic property calculations
 
 ### Visualization
+
 - **Matplotlib**: Scientific plotting and visualization
   - High-quality figure generation
   - Professional formatting
   - Publication-ready plots
 
 ### Development Environment
+
 - **Jupyter**: Interactive development and analysis
 - **Conda**: Package and environment management
 
@@ -204,6 +218,7 @@ This script provides additional analysis including:
 ### CALPHAD Methodology
 
 CALPHAD (CALculation of PHAse Diagrams) is a computational approach that:
+
 - Uses thermodynamic databases to predict phase equilibria
 - Combines experimental data with theoretical models
 - Enables prediction of phase diagrams for complex systems
@@ -231,18 +246,21 @@ CALPHAD (CALculation of PHAse Diagrams) is a computational approach that:
 ## 🏭 Applications
 
 ### Industrial Applications
+
 - **Marine Engineering**: Seawater corrosion resistance
 - **Chemical Processing**: Acid resistance and high-temperature stability
 - **Electrical Engineering**: Good conductivity with corrosion resistance
 - **Aerospace**: Lightweight design with excellent properties
 
 ### Processing Applications
+
 - **Casting**: Wide melting range enables good castability
 - **Welding**: Gradual solidification reduces cracking
 - **Heat Treatment**: Homogenization and property optimization
 - **Powder Metallurgy**: Sintering in two-phase region
 
 ### Alloy Design
+
 - **Property Tailoring**: Continuous property variation with composition
 - **Cost Optimization**: Balance between performance and economics
 - **Quality Control**: Predictable behavior and consistent properties
@@ -257,12 +275,12 @@ Contributions are welcome! Please feel free to:
 4. Submit a pull request
 
 ### Areas for Contribution
+
 - Additional alloy compositions
 - Enhanced visualization features
 - Extended thermodynamic analysis
 - Educational content improvements
 - Documentation enhancements
-
 
 ## 📚 Additional Resources
 
@@ -274,6 +292,7 @@ Contributions are welcome! Please feel free to:
 ## 📞 Support
 
 For questions, issues, or contributions, please:
+
 - Open an issue on GitHub
 - Contact the project maintainers
 - Refer to the documentation in the `data/` directory
